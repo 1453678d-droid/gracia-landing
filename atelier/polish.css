@@ -1,0 +1,41 @@
+/* Soft ribbon light follows the approved lavender mockup through the page. */
+.continuation{background:#ead5fa url('assets/lavender-backdrop.svg') repeat-y center top/1600px 1600px}
+#atmosphere,#reviews,#start,#program,#path,#faq,#branches{background:transparent}
+/* Section names are badges, without technical-looking brackets. */
+.kicker{display:inline-flex;align-items:center;justify-content:center;justify-self:start;align-self:start;width:fit-content;max-width:100%;padding:7px 15px;border:1px solid #b784d34d;border-radius:999px;background:#f7ecffcc;color:#71409a;font-size:13px;font-weight:600;line-height:1.45;letter-spacing:0}
+#enroll .section-head .kicker,#contacts>.kicker{background:#fff2;border-color:#fff5;color:#fff}
+#enroll form>.kicker{background:#ead5fa;border-color:#b784d34d;color:#71567f}
+/* The trophy is a newly rendered object, with no hue-shifted cutout matte. */
+#home .hero-trophy{filter:drop-shadow(0 13px 15px #4e0b6d24)}
+.sketch-icon{display:inline-block;width:38px;height:38px;flex:none;color:currentColor;overflow:visible;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.sketch-card{position:absolute;right:27px;top:28px;width:44px;height:44px;color:var(--ink)}
+#start .growth-item:first-child .sketch-card,#path .path-timeline li:nth-child(3n+2) .sketch-card{color:#f7eaff}
+#path .sketch-card{width:42px;height:42px;right:24px;top:27px}
+#atmosphere .media-slots .sketch-icon{filter:none;width:36px;height:36px;color:var(--ink)}
+#atmosphere .media-slots>div:nth-child(2) .sketch-icon{color:#fff}
+#atmosphere .photo-open>.button-icon::before,#atmosphere .photo-open>.button-icon::after{display:none}
+#atmosphere .photo-open>.button-icon{display:grid;place-items:center;width:34px;height:34px}
+#atmosphere .photo-open .sketch-photo{width:23px;height:23px;color:var(--violet)}
+#branches .map-pin .sketch-icon{width:52px;height:52px;color:#fff}
+@media(max-width:720px){.continuation{background-size:1000px 1000px}.kicker{font-size:12px;padding:7px 13px}.sketch-card{right:22px;top:25px;width:38px;height:38px}#path .sketch-card{position:static;grid-column:2;grid-row:1;width:34px;height:34px;justify-self:end;align-self:start}#path .path-timeline h3{padding-right:43px}#branches .map-pin .sketch-icon{width:44px;height:44px}}
+/* The photo itself keeps rounded corners while the entire frame remains visible. */
+#atmosphere .photo-open{display:flex;align-items:center;justify-content:center}
+#atmosphere .photo-open img{width:auto;height:auto;max-width:100%;max-height:100%;border-radius:14px}
+#reviews .review-card{background:var(--paper)}
+@media(min-width:1001px){
+ #branches .branch-layout>div:first-child{display:flex;flex-direction:column;height:620px;min-height:620px;padding:22px}
+ #branches .map-draft{height:620px;min-height:620px}
+ #branches .segmented{flex:none;align-self:flex-start;margin-bottom:12px}
+ #branches .branch-list{flex:none}
+ #branches .branch-row{padding:12px 0;gap:12px}
+ #branches .branch-row>div:last-child{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;align-items:baseline}
+ #branches .branch-row .small-cap{font-size:12px;line-height:1.4;margin:0}
+ #branches .branch-row h3{font-size:26px;line-height:1.1;margin:0;min-width:0}
+ #branches .branch-row p:not(.small-cap){grid-column:1/-1;font-size:14px;line-height:1.5;margin:0}
+ #branches .branch-row .muted{font-size:12px!important;line-height:1.4!important}
+ #branches .branch-actions{grid-column:1/-1;gap:8px 18px;font-size:13px;line-height:1.5;margin-top:3px}
+ #branches .text-button{font-size:13px;line-height:1.5}
+ #branches .branch-foot{font-size:14px;line-height:1.5;margin: auto 0 12px;padding-top:12px}
+ #branches .branch-layout>div:first-child>.button{align-self:flex-start;min-height:50px}
+}
+@media(max-width:720px){#start .visit-steps h4 br{display:initial}}

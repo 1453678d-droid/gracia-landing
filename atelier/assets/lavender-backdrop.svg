@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1600" viewBox="0 0 1600 1600">
+ <defs>
+  <linearGradient id="base" x2="0" y2="1"><stop stop-color="#ead5fa"/><stop offset=".35" stop-color="#e8cbfa"/><stop offset=".67" stop-color="#e2c2f5"/><stop offset="1" stop-color="#ead5fa"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#fff1ff" stop-opacity=".9"/><stop offset="1" stop-color="#f9e5ff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaff" stop-opacity=".1"/><stop offset=".35" stop-color="#fff8ff" stop-opacity=".85"/><stop offset=".6" stop-color="#d4a9f0" stop-opacity=".16"/><stop offset=".85" stop-color="#fff6ff" stop-opacity=".7"/><stop offset="1" stop-color="#f6e8ff" stop-opacity=".12"/></linearGradient>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="22"/></filter>
+ </defs>
+ <path fill="url(#base)" d="M0 0h1600v1600H0z"/>
+ <ellipse cx="1270" cy="450" rx="700" ry="500" fill="url(#light)"/>
+ <ellipse cx="210" cy="1130" rx="600" ry="400" fill="url(#light)" opacity=".55"/>
+ <g fill="none" filter="url(#soft)">
+  <path d="M-200 930C250 480 840 390 1110 700s-490 490-500 655 690 135 1200-380" stroke="url(#silk)" stroke-width="80" opacity=".82"/>
+  <path d="M-180 910C280 460 840 415 1084 708s-493 463-500 652 720 110 1240-380" stroke="#fffaff" stroke-width="12" opacity=".8"/>
+ </g>
+</svg>
