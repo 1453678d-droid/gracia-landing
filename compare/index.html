@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="color-scheme" content="light">
+  <title>ГрациЯ — сравнение дизайна</title>
+  <style>
+    *{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Arial,sans-serif;color:#211335;background:#f3f0f8}body{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr);overflow:hidden}button,select,a{-webkit-tap-highlight-color:transparent}button,select{font:inherit}button,a,select{outline-offset:4px}button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid #7747ee}button{cursor:pointer}.toolbar{background:#fff;border-bottom:1px solid #ded7e9;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.identity{display:flex;align-items:center;gap:13px}.mark{font:italic 35px Georgia,serif;color:#7747ee;line-height:1}.identity h1{font-size:15px;margin:0 0 5px;letter-spacing:-.3px}.identity p{font-size:12px;color:#7a7088;margin:0}.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.modes{display:flex;background:#f0ecf7;padding:3px;border-radius:10px;gap:2px}.modes button{border:0;background:transparent;color:#71647f;font-size:12px;border-radius:7px;padding:10px 12px;white-space:nowrap}.modes button[aria-pressed=true]{background:#211335;color:#fff;box-shadow:0 2px 6px #21133518}.select-label{display:flex;align-items:center;gap:7px;font-size:11px;color:#74677f}.select-label select{background:#fff;color:#332441;border:1px solid #ded7e9;border-radius:8px;font-size:12px;padding:9px 28px 9px 10px;max-width:185px}.workspace{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:14px;min-height:0}.pane{min-width:0;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr);border:1px solid #e0d9eb;border-radius:13px;overflow:hidden;background:#e8e1f1;box-shadow:0 4px 20px #21133505}.pane-heading{background:#fff;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 15px;border-bottom:1px solid #e4ddee}.pane-label{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600}.dot{width:7px;height:7px;display:inline-block;background:#b9aec8;border-radius:50%}.pane-after .dot{background:#7747ee}.pane-heading a{color:#7747ee;text-decoration:none;font-size:11px;white-space:nowrap}.pane-heading a:hover{text-decoration:underline}.preview{min-height:0;min-width:0;position:relative;overflow:hidden;background:#e8e1f1}.preview iframe{display:block;position:absolute;top:0;left:0;border:0;background:white;transform-origin:top left}.workspace[data-mode=before],.workspace[data-mode=after]{grid-template-columns:minmax(0,1fr)}.workspace[data-mode=before] .pane-after,.workspace[data-mode=after] .pane-before{display:none}.pane-after .pane-label{color:#6032be}.desktop-note{font-size:11px;color:#85788f;margin-left:2px}.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(min-width:1500px){.toolbar{padding-inline:30px}.workspace{gap:20px;padding:20px}}@media(max-width:1000px){.toolbar{gap:13px;padding:13px 16px}.identity h1{font-size:14px}.identity p{display:none}.controls{gap:8px}.select-label>span,.desktop-note{display:none}.select-label select{max-width:155px}.modes button{padding:9px 10px}}@media(max-width:720px){.toolbar{padding:12px;gap:12px}.identity{gap:9px}.identity h1{font-size:13px;margin:0}.mark{font-size:28px}.controls{display:contents}.modes{margin-left:auto}.modes button{padding:8px 11px}.modes button[data-mode=split]{display:none}.section-control{width:100%;display:flex}.section-control select{width:100%;max-width:none;padding-block:9px}.device-control{display:none}.workspace{padding:8px;gap:0;grid-template-columns:minmax(0,1fr)}.pane{border-radius:10px}.pane-heading{padding:10px 12px}.pane-label{font-size:11px}.pane-heading a{font-size:10px}}@media(prefers-reduced-motion:no-preference){.modes button{transition:background .18s,color .18s}}
+  </style>
+</head>
+<body>
+  <header class="toolbar">
+    <div class="identity"><span class="mark" aria-hidden="true">Г</span><div><h1>ГрациЯ · сравнение дизайна</h1><p>Те же тексты. Новое оформление.</p></div></div>
+    <div class="controls">
+      <div class="modes" role="group" aria-label="Режим сравнения">
+        <button type="button" data-mode="split" aria-pressed="true">Рядом</button>
+        <button type="button" data-mode="before" aria-pressed="false">До</button>
+        <button type="button" data-mode="after" aria-pressed="false">После</button>
+      </div>
+      <label class="select-label section-control"><span>Раздел</span><select id="section" aria-label="Перейти к разделу в обеих версиях"><option value="home">Первый экран</option><option value="atmosphere">Атмосфера центра</option><option value="reviews">Отзывы родителей</option><option value="start">Знакомство и развитие</option><option value="program">Программа занятий</option><option value="path">Спортивный путь</option><option value="enroll">Запись на пробную</option><option value="faq">Вопросы и ответы</option><option value="branches">Филиалы</option><option value="contacts">Контакты</option></select></label>
+      <label class="select-label device-control"><span>Экран</span><select id="device" aria-label="Ширина сайта в предпросмотре"><option value="1200">Компьютер · 1200</option><option value="390">Телефон · 390</option></select></label>
+    </div>
+  </header>
+  <main class="workspace" data-mode="split" aria-label="Сравнение двух версий сайта">
+    <section class="pane pane-before" aria-labelledby="before-title">
+      <div class="pane-heading"><div class="pane-label" id="before-title"><span class="dot" aria-hidden="true"></span>Текущий прототип</div><a href="../" target="_blank" rel="noopener">Открыть отдельно ↗</a></div>
+      <div class="preview"><iframe src="../" title="Текущий прототип ГрациЯ"></iframe></div>
+    </section>
+    <section class="pane pane-after" aria-labelledby="after-title">
+      <div class="pane-heading"><div class="pane-label" id="after-title"><span class="dot" aria-hidden="true"></span>Дизайнерская версия</div><a href="../atelier/" target="_blank" rel="noopener">Открыть отдельно ↗</a></div>
+      <div class="preview"><iframe src="../atelier/" title="Новая дизайнерская версия ГрациЯ"></iframe></div>
+    </section>
+  </main>
+  <script>
+    (() => {
+      const workspace = document.querySelector('.workspace');
+      const modeButtons = [...document.querySelectorAll('.modes button')];
+      const previews = [...document.querySelectorAll('.preview')];
+      const frames = previews.map(preview => preview.querySelector('iframe'));
+      const section = document.querySelector('#section');
+      const device = document.querySelector('#device');
+      const small = matchMedia('(max-width:720px)');
+      let mode = small.matches ? 'after' : 'split';
+      function fit() {
+        previews.forEach(preview => {
+          const width = preview.clientWidth;
+          const height = preview.clientHeight;
+          if (!width || !height) return;
+          const frame = preview.querySelector('iframe');
+          const targetWidth = small.matches ? width : Number(device.value);
+          const scale = small.matches ? 1 : Math.min(width / targetWidth, 1);
+          const left = Math.max(0, (width - targetWidth * scale) / 2);
+          const widthChanged = frame.dataset.previewWidth !== String(targetWidth);
+          frame.style.width = `${targetWidth}px`;
+          frame.style.height = `${Math.ceil(height / scale)}px`;
+          frame.style.left = `${left}px`;
+          frame.style.transform = `scale(${scale})`;
+          frame.dataset.previewWidth = String(targetWidth);
+          if (widthChanged) requestAnimationFrame(() => goToSection(frame));
+        });
+      }
+      function setMode(next) {
+        mode = small.matches && next === 'split' ? 'after' : next;
+        workspace.dataset.mode = mode;
+        modeButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.mode === mode)));
+        requestAnimationFrame(fit);
+      }
+      function goToSection(frame) {
+        try {
+          const page = frame.contentWindow;
+          const target = page.document.getElementById(section.value);
+          if (section.value === 'home') page.scrollTo({top:0,behavior:'instant'});
+          else if (target) target.scrollIntoView({block:'start',behavior:'instant'});
+        }
+        catch (_) { /* The direct links remain available if a browser blocks frame access. */ }
+      }
+      modeButtons.forEach(button => button.addEventListener('click', () => setMode(button.dataset.mode)));
+      section.addEventListener('change', () => frames.forEach(goToSection));
+      device.addEventListener('change', fit);
+      frames.forEach(frame => frame.addEventListener('load', () => { fit(); if (section.value !== 'home') goToSection(frame); }));
+      const observer = new ResizeObserver(fit);
+      previews.forEach(preview => observer.observe(preview));
+      small.addEventListener('change', () => setMode(small.matches ? 'after' : 'split'));
+      setMode(mode);
+    })();
+  </script>
+</body>
+</html>
